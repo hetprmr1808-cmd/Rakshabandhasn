@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For My Sister 💗</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:Georgia,"Times New Roman",serif;
+  background:linear-gradient(135deg,#fff4f8,#ffe5ef 45%,#fff8fb);
+  color:#5d3043; overflow-x:hidden;
+}
+#intro{
+  position:fixed;inset:0;z-index:20;display:flex;align-items:center;justify-content:center;
+  background:radial-gradient(circle at top,#ffd6e6,#ffb7d0 45%,#d96b98);
+  transition:opacity .9s,visibility .9s;
+}
+#intro.hide{opacity:0;visibility:hidden}
+.intro-card{text-align:center;color:white;padding:30px;animation:float 3s ease-in-out infinite}
+.intro-card .heart{font-size:70px;animation:beat 1.2s infinite}
+.intro-card h1{font-size:clamp(38px,8vw,78px);margin:15px 0 10px}
+.intro-card p{font:18px Arial,sans-serif;opacity:.95}
+.enter{
+  margin-top:28px;border:0;border-radius:999px;padding:14px 30px;
+  background:white;color:#c24d79;font-weight:bold;font-size:16px;cursor:pointer;
+  box-shadow:0 10px 30px #9e416855;transition:.3s
+}
+.enter:hover{transform:translateY(-4px) scale(1.04)}
+header{min-height:100vh;display:grid;place-items:center;text-align:center;padding:90px 20px;position:relative}
+.hero{max-width:900px;position:relative;z-index:2}
+.kicker{font:600 14px Arial,sans-serif;letter-spacing:4px;text-transform:uppercase;color:#bd5b80}
+.hero h2{font-size:clamp(48px,10vw,105px);line-height:.95;margin:18px 0}
+.hero h2 span{color:#d44f83}
+.hero p{font:19px/1.8 Arial,sans-serif;max-width:680px;margin:auto;color:#805368}
+.btn{
+ display:inline-block;margin-top:28px;padding:14px 24px;border-radius:999px;text-decoration:none;
+ background:#d85587;color:#fff;font:bold 15px Arial,sans-serif;box-shadow:0 12px 25px #c64f7c45;
+}
+section{padding:90px 20px;max-width:1050px;margin:auto}
+.title{text-align:center;margin-bottom:45px}
+.title small{font:600 12px Arial,sans-serif;letter-spacing:3px;color:#c25c82}
+.title h3{font-size:clamp(34px,6vw,58px);margin-top:10px}
+.story{
+ display:grid;grid-template-columns:1fr 1fr;gap:25px;align-items:stretch
+}
+.card{
+ background:#ffffffaa;border:1px solid #fff;border-radius:28px;padding:30px;
+ box-shadow:0 15px 45px #9e54711c;backdrop-filter:blur(8px)
+}
+.card h4{font-size:27px;margin-bottom:13px;color:#a63d67}
+.card p{font:16px/1.8 Arial,sans-serif;color:#795365}
+.memory{
+ display:grid;grid-template-columns:repeat(3,1fr);gap:18px
+}
+.memory .box{
+ min-height:210px;border-radius:25px;padding:25px;display:flex;flex-direction:column;justify-content:end;
+ background:linear-gradient(145deg,#fff,#ffdce9);box-shadow:0 12px 30px #a44f6c1c;
+ transition:.35s
+}
+.memory .box:hover{transform:translateY(-8px) rotate(-1deg)}
+.box .emoji{font-size:45px;margin-bottom:auto}
+.box h4{font-size:23px;margin-bottom:8px}
+.box p{font:14px/1.55 Arial,sans-serif}
+.letter{
+ background:#fffdf8;border-radius:25px;padding:45px;box-shadow:0 20px 60px #7c43521c;
+ position:relative;border:1px solid #f4e1e8
+}
+.letter:before{content:"♥";position:absolute;right:25px;top:20px;color:#e46b98;font-size:25px}
+.letter p{font:18px/2 Arial,sans-serif;color:#674251;margin-bottom:17px}
+.signature{font-family:cursive;font-size:30px;color:#c84e7e;text-align:right;margin-top:25px}
+.reveal-wrap{text-align:center}
+#secret{
+ max-height:0;overflow:hidden;opacity:0;transition:all .8s ease;
+}
+#secret.open{max-height:500px;opacity:1;margin-top:25px}
+.secret-card{
+ background:linear-gradient(135deg,#d95386,#b73869);color:white;padding:38px;border-radius:28px;
+ box-shadow:0 20px 50px #a33c642e
+}
+.secret-card h4{font-size:34px;margin-bottom:12px}
+.secret-card p{font:16px/1.8 Arial,sans-serif}
+footer{text-align:center;padding:55px 20px;color:#986477;font:14px Arial,sans-serif}
+.floating{position:fixed;bottom:-30px;font-size:20px;pointer-events:none;animation:rise linear forwards;z-index:1}
+.sparkle{position:absolute;font-size:24px;opacity:.6;animation:float 4s ease-in-out infinite}
+.s1{top:20%;left:10%}.s2{top:30%;right:12%}.s3{bottom:15%;left:18%}.s4{bottom:25%;right:20%}
+@keyframes rise{to{transform:translateY(-110vh) rotate(360deg);opacity:0}}
+@keyframes beat{50%{transform:scale(1.18)}}
+@keyframes float{50%{transform:translateY(-10px)}}
+@media(max-width:750px){
+ .story,.memory{grid-template-columns:1fr}
+ section{padding:65px 18px}
+ .letter{padding:28px}
+ .hero h2{font-size:58px}
+}
+</style>
+</head>
+<body>
+
+<div id="intro">
+  <div class="intro-card">
+    <div class="heart">💗</div>
+    <h1>For My Sister</h1>
+    <p>A little corner of the internet, made just for you.</p>
+    <button class="enter" onclick="enterSite()">Open Your Surprise ✨</button>
+  </div>
+</div>
+
+<header id="home">
+  <div class="sparkle s1">✦</div><div class="sparkle s2">✧</div>
+  <div class="sparkle s3">♡</div><div class="sparkle s4">✦</div>
+  <div class="hero">
+    <div class="kicker">A tiny website with a huge amount of love</div>
+    <h2>Hey, <span>Beautiful Sister</span> 🌸</h2>
+    <p>
+      You are not just my sister. You are one of those rare people who can make
+      ordinary days feel special, turn chaos into laughter, and make home feel like home.
+    </p>
+    <a class="btn" href="#letter">Read My Letter 💌</a>
+  </div>
+</header>
+
+<section>
+  <div class="title">
+    <small>WHY YOU'RE SPECIAL</small>
+    <h3>Things I Love About You</h3>
+  </div>
+  <div class="story">
+    <div class="card"><h4>🌷 Your Heart</h4><p>You care deeply, even when you don't say it. Your kindness is one of the most beautiful things about you.</p></div>
+    <div class="card"><h4>😂 Your Madness</h4><p>Our random jokes, silly arguments and completely unnecessary laughter are memories I would never trade.</p></div>
+    <div class="card"><h4>🫶 Your Strength</h4><p>You keep moving forward even when things are difficult. I hope you always remember how strong you are.</p></div>
+    <div class="card"><h4>✨ Simply You</h4><p>You don't have to be perfect. Being yourself is already more than enough.</p></div>
+  </div>
+</section>
+
+<section>
+  <div class="title">
+    <small>OUR LITTLE UNIVERSE</small>
+    <h3>Some Things I'll Always Remember</h3>
+  </div>
+  <div class="memory">
+    <div class="box"><div class="emoji">🤣</div><h4>The Laughs</h4><p>The kind of laughter where neither of us can explain what was even funny.</p></div>
+    <div class="box"><div class="emoji">🍫</div><h4>The Little Things</h4><p>Sharing snacks, talking about random stuff and stealing each other's things.</p></div>
+    <div class="box"><div class="emoji">🌙</div><h4>Late Conversations</h4><p>The talks that somehow start with nothing and end with everything.</p></div>
+  </div>
+</section>
+
+<section id="letter">
+  <div class="title">
+    <small>A LETTER FOR YOU</small>
+    <h3>Dear Sister,</h3>
+  </div>
+  <div class="letter">
+    <p>If I don't say it often enough, let me say it here: I am really lucky to have you.</p>
+    <p>Life changes, people grow, and we may not always have the time to talk like we used to. But no matter where life takes us, you'll always have a special place in my heart.</p>
+    <p>I hope you chase the things that make you happy, laugh loudly, dream ridiculously big, and never forget how amazing you are.</p>
+    <p>And whenever you need someone — for a celebration, a bad day, a stupid joke, or absolutely nothing — I'll be there.</p>
+    <div class="signature">Always your sibling, ❤️</div>
+  </div>
+</section>
+
+<section>
+  <div class="reveal-wrap">
+    <div class="title">
+      <small>ONE LAST THING</small>
+      <h3>I Have a Secret...</h3>
+    </div>
+    <button class="enter" onclick="reveal()">Don't Click This 😌</button>
+    <div id="secret">
+      <div class="secret-card">
+        <h4>Okay, you clicked it! 💕</h4>
+        <p>
+          Here's the secret: no matter how annoying you can be sometimes...
+          I would still choose you as my sister every single time. 🌸
+          <br><br>
+          You mean more to me than this little website could ever explain.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  Made with love, memories & a little bit of sibling madness 💗<br>
+  <span id="year"></span>
+</footer>
+
+<script>
+function enterSite(){
+  document.getElementById('intro').classList.add('hide');
+  document.body.style.overflow='auto';
+  createHearts();
+}
+function reveal(){
+  document.getElementById('secret').classList.toggle('open');
+}
+document.getElementById('year').textContent=new Date().getFullYear();
+
+function createHearts(){
+  setInterval(()=>{
+    const el=document.createElement('div');
+    el.className='floating';
+    el.textContent=['💗','🌸','✨','💕','♡'][Math.floor(Math.random()*5)];
+    el.style.left=Math.random()*100+'vw';
+    el.style.animationDuration=(5+Math.random()*5)+'s';
+    el.style.fontSize=(14+Math.random()*18)+'px';
+    document.body.appendChild(el);
+    setTimeout(()=>el.remove(),10000);
+  },700);
+}
+document.body.style.overflow='hidden';
+</script>
+</body>
+</html>
